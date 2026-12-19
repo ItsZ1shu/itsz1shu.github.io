@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#080d11">
+    <meta name="description" content="在下紫薯 z1shu 的 VATSIM 飞行记录归档：查看之前飞过的全部航段、计划航路与相关视频。">
+    <title>更多记录｜在下紫薯 z1shu</title>
+    <link rel="canonical" href="https://itsz1shu.github.io/vatsim/archive/">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="在下紫薯 z1shu">
+    <meta property="og:title" content="更多记录｜在下紫薯 z1shu">
+    <meta property="og:description" content="从 2026 年 3 月开始的全部 VATSIM 飞行记录，按时间归档。">
+    <meta property="og:url" content="https://itsz1shu.github.io/vatsim/archive/">
+    <meta property="og:image" content="https://itsz1shu.github.io/img/aviation/cloud-run-xp12-1280.webp">
+    <meta name="twitter:card" content="summary_large_image">
+    <link rel="icon" href="/img/z1shu.ico" type="image/x-icon">
+    <link rel="preload" href="/fonts/barlow-condensed-600.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="/fonts/barlow-condensed-700.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="/css/site.css">
+    <link rel="stylesheet" href="/css/flight-archive.css">
+    <script src="/js/site.js" defer></script>
+    <script src="/js/flight-videos.js" defer></script>
+    <script src="/js/flight-archive.js" defer></script>
+</head>
+<body class="page-archive">
+    <a class="skip-link" href="#main">跳到主要内容</a>
+
+    <header class="site-header" data-site-header>
+        <div class="container site-header__inner">
+            <a class="brand" href="/" aria-label="在下紫薯 z1shu 首页">
+                <img src="/img/z1shu_logo_nav.png" alt="" width="1559" height="556">
+            </a>
+            <nav class="site-nav" aria-label="主导航">
+                <a href="/">首页</a>
+                <a href="/projects/">建筑</a>
+                <a href="/vatsim/" aria-current="page">模拟飞行</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="archive-main" id="main">
+        <section class="archive-intro" aria-labelledby="archive-title">
+            <div class="container">
+                <a class="archive-back" href="/vatsim/#recent-flights"><span aria-hidden="true">←</span> 返回近期航班</a>
+                <p class="eyebrow">FLIGHT ARCHIVE · VATSIM CID 1958356</p>
+                <h1 class="archive-title" id="archive-title">飞行记录<span>ALL FLIGHTS</span></h1>
+                <p class="archive-lede">每一段起落，都留在这里。</p>
+                <p class="archive-desc">这是 VATSIM 目前还能查到的全部连线记录，按时间从新到旧排列。同一航班短时断线重连会自动合并，少于 5 分钟的连线不会计入；少数没有匹配到飞行计划的记录，只保留呼号与连线时段。</p>
+
+                <dl class="archive-stats">
+                    <div>
+                        <dt>FLIGHTS / 航班</dt>
+                        <dd id="statFlights">—</dd>
+                    </div>
+                    <div>
+                        <dt>BLOCK TIME / 总时长</dt>
+                        <dd id="statHours">—</dd>
+                    </div>
+                    <div>
+                        <dt>AIRPORTS / 机场</dt>
+                        <dd id="statAirports">—</dd>
+                    </div>
+                    <div>
+                        <dt>TYPES / 机型</dt>
+                        <dd id="statAircraft">—</dd>
+                    </div>
+                </dl>
+                <p class="archive-range" id="statRange">正在读取记录范围…</p>
+            </div>
+        </section>
+
+        <section class="archive-body" aria-labelledby="archive-list-title">
+            <div class="container">
+                <div class="archive-toolbar">
+                    <div class="archive-toolbar__heading">
+                        <span class="archive-toolbar__eyebrow">LOG BOOK</span>
+                        <h2 id="archive-list-title">全部航班</h2>
+                    </div>
+                    <label class="archive-search">
+                        <span class="sr-only">搜索航班记录</span>
+                        <span class="archive-search__icon" aria-hidden="true">⌕</span>
+                        <input id="archiveSearch" type="search" placeholder="搜索呼号、机场、机型或航路" autocomplete="off" spellcheck="false">
+                    </label>
+                    <div class="archive-filters" role="group" aria-label="筛选航班">
+                        <button class="archive-filter is-active" type="button" data-filter="all" aria-pressed="true">全部</button>
+                        <button class="archive-filter" type="button" data-filter="video" aria-pressed="false">有视频</button>
+                    </div>
+                </div>
+
+                <p class="archive-result" id="archiveResult" role="status" aria-live="polite">正在读取飞行记录…</p>
+                <noscript>
+                    <p class="archive-state">查看飞行归档需要启用 JavaScript。也可以先回到 <a href="/vatsim/#recent-flights">近期航班</a>。</p>
+                </noscript>
+                <div class="archive-list" id="archiveList"></div>
+                <div class="archive-empty" id="archiveEmpty" hidden>没有找到匹配的航班。换一个呼号、机场或机型试试。</div>
+                <div class="archive-state" id="archiveState" hidden>
+                    <strong id="archiveStateTitle">飞行记录暂时没有接上</strong>
+                    <span id="archiveStateText">可能是网络波动，或 archive.json 还没有生成。稍后重新读取一次。</span>
+                    <br>
+                    <button id="archiveRetry" type="button">重新读取</button>
+                </div>
+
+                <p class="archive-footnote">
+                    数据来自 VATSIM Ratings API 的公开连线历史与飞行计划，由 GitHub Actions 自动整理；覆盖范围以 VATSIM 当前保留的记录为准。想查看最新一班，请回到 <a href="/vatsim/#recent-flights">近期航班</a>；飞行视频同步自 <a href="https://space.bilibili.com/530957345?spm_id_from=333.788.0.0" target="_blank" rel="noopener noreferrer">Bilibili 主页</a>。所有时间均为北京时间（UTC+8）。
+                </p>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container site-footer__main">
+            <div class="site-footer__brand">
+                <img src="/img/z1shu_logo_nav.png" alt="在下紫薯 z1shu" width="1559" height="556">
+                <p class="site-footer__tagline">飞在天上，也建在方块里。<br>把喜欢的事情，慢慢做成自己的世界。</p>
+            </div>
+            <div class="site-footer__links">
+                <div class="site-footer__col">
+                    <span class="site-footer__label">EXPLORE</span>
+                    <a href="/">首页</a>
+                    <a href="/projects/">建筑</a>
+                    <a href="/vatsim/" aria-current="page">模拟飞行</a>
+                </div>
+                <div class="site-footer__col">
+                    <span class="site-footer__label">ELSEWHERE</span>
+                    <a href="https://space.bilibili.com/530957345" target="_blank" rel="noopener noreferrer">Bilibili ↗</a>
+                    <a href="https://qm.qq.com/q/lGPSeNE66A" target="_blank" rel="noopener noreferrer">QQ 群聊 ↗</a>
+                    <a href="https://pd.qq.com/s/j8tz1f39" target="_blank" rel="noopener noreferrer">QQ 频道 ↗</a>
+                </div>
+            </div>
+        </div>
+        <div class="container site-footer__bottom">
+            <span>© 2026 在下紫薯 z1shu</span>
+            <span>X-PLANE 12 · VATSIM · MINECRAFT</span>
+        </div>
+    </footer>
+</body>
+</html>

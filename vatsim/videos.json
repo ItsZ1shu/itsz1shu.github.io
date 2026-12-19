@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "memberId": "530957345",
+  "generatedAt": "2026-12-19T10:06:18Z",
+  "source": "Bilibili public archive list",
+  "sourceUrl": "https://space.bilibili.com/530957345/video",
+  "videos": [
+    {
+      "bvid": "BV1qT1jzrEdD",
+      "title": "ZBHH | RNAV ILSDME z RWY25 | 你好盛乐！Hello Shengle!",
+      "description": "模拟器：X-plane12 平台：VATSIM 机模：Toliss A320neo",
+      "url": "https://www.bilibili.com/video/BV1qT1jzrEdD/",
+      "publishedAt": "2026-11-29T08:15:57Z",
+      "durationSeconds": 134
+    },
+    {
+      "bvid": "BV15hy8zzEhk",
+      "title": "ZBYZ | RNP ILS/DME z RWY29",
+      "description": "模拟器：X-plane12 平台：VATSIM 机模：Levelup 737-800 直播回放：https://www.bilibili.com/video/BV1JWy8z5EBS/",
+      "url": "https://www.bilibili.com/video/BV15hy8zzEhk/",
+      "publishedAt": "2026-11-21T05:42:56Z",
+      "durationSeconds": 179
+    },
+    {
+      "bvid": "BV12jyszCEUw",
+      "title": "ZBHH | RNAV ILS/DME y RWY26 | 再见白塔! Farewell Baita",
+      "description": "模拟器：X-plane12 平台：VATSIM 机模：Levelup 737-800 直播回放：https://www.bilibili.com/video/BV1oZyWzdEkP/ 呼和浩特白塔国际机场，位于中国内蒙古自治区呼和浩特市赛罕区巴彦街道，西距离呼和浩特市中心约14千米，为4E级国际机场、区域航空枢纽。 呼和浩特白塔机场于1958年9月2日开工，同年10月1日建成通航；1987年7月16日，呼和浩特白塔机场T1航站楼启用；2006年7月6日，呼和浩特白塔机场新跑道启用；2007年7月12",
+      "url": "https://www.bilibili.com/video/BV12jyszCEUw/",
+      "publishedAt": "2026-11-20T16:43:17Z",
+      "durationSeconds": 125
+    },
+    {
+      "bvid": "BV1k4HZ6xECV",
+      "title": "🔥 | ZYDD | 19 NDB/DME",
+      "description": "模拟器：X-plane12 机模：Toliss A20N Volanta飞行记录：https://fly.volanta.app/flights/01a10c78-855e-70fa-8aca-cab137cf2e59 直播回放：https://www.bilibili.com/video/BV1cYHZ6pEF8/ 被锤爆的丹东塔台：@0x00A0 被坑害的OVO391：@奇诺_Kinomi",
+      "url": "https://www.bilibili.com/video/BV1k4HZ6xECV/",
+      "publishedAt": "2026-10-06T04:38:50Z",
+      "durationSeconds": 207
+    },
+    {
+      "bvid": "BV1JaNn66Esk",
+      "title": "💀 | RCTP | 巴威大挑战",
+      "description": "模拟器：X-plane12 机模：Toliss A21N Volanta飞行记录：https://fly.volanta.app/flights/019f4c5f-8a7a-7af4-a9f8-f017afa67107 直播回放：https://www.bilibili.com/video/BV1rGNH6GE5D",
+      "url": "https://www.bilibili.com/video/BV1JaNn66Esk/",
+      "publishedAt": "2026-07-10T18:09:40Z",
+      "durationSeconds": 160
+    },
+    {
+      "bvid": "BV1TYjW6dEnp",
+      "title": "[日常飞行] VHHH->ZSPD CCA1023",
+      "description": "平台：VATSIM 模拟器：X-plane12 机模：FlightFactor A350 Volanta飞行记录：https://fly.volanta.app/flights/019ee3c7-3c0c-7223-be06-e6a66f26c1f4",
+      "url": "https://www.bilibili.com/video/BV1TYjW6dEnp/",
+      "publishedAt": "2026-06-20T16:44:30Z",
+      "durationSeconds": 2961
+    },
+    {
+      "bvid": "BV1zGDyBSEBd",
+      "title": "VATSIM 三亚开放日",
+      "description": "第二次飞vatsim，今天趁着三亚开放日飞了一次成都天府(ZUTF)->三亚凤凰(ZJSY)。这次带着@Yeettee （第一次非）一起飞的。 平台：VATSIM 模拟器：X-Plane12 机模：Toliss A321neo Volanta飞行记录：https://fly.volanta.app/flights/baef9712-e4f3-497f-a14a-49391fe70dc5",
+      "url": "https://www.bilibili.com/video/BV1zGDyBSEBd/",
+      "publishedAt": "2026-04-11T17:13:28Z",
+      "durationSeconds": 13332
+    },
+    {
+      "bvid": "BV1ziSDBeEnA",
+      "title": "第一次飞vatsim",
+      "description": "第一次飞vatsim就决定飞vhhh是个非常差的决定，香港特有的英文交流让本就不熟练的我更加弱智。 平台：Vatsim 模拟器：X-Plane12 航线：ZSPD-VHHH 机模：AG330 Volanta 飞行记录:：https://fly.volanta.app/flights/62554c76-274b-4f85-b6e5-bb6626d78e29",
+      "url": "https://www.bilibili.com/video/BV1ziSDBeEnA/",
+      "publishedAt": "2026-04-05T12:18:40Z",
+      "durationSeconds": 4066
+    }
+  ]
+}
