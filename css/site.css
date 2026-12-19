@@ -378,7 +378,8 @@ button {
 }
 
 .hero--page {
-    min-height: clamp(560px, 78svh, 760px);
+    min-height: 100vh;
+    min-height: 100svh;
 }
 
 .hero__media {
@@ -1707,10 +1708,6 @@ button {
 @media (max-width: 820px) {
     :root {
         --header-h: 68px;
-    }
-
-    .hero--page {
-        min-height: clamp(540px, 76svh, 680px);
     }
 
     .hero__rail {
