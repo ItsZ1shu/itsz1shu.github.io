@@ -373,7 +373,8 @@ button {
 }
 
 .hero--home {
-    min-height: clamp(680px, 100svh, 920px);
+    min-height: 100vh;
+    min-height: 100svh;
 }
 
 .hero--page {
@@ -1706,10 +1707,6 @@ button {
 @media (max-width: 820px) {
     :root {
         --header-h: 68px;
-    }
-
-    .hero--home {
-        min-height: clamp(660px, 100svh, 820px);
     }
 
     .hero--page {
