@@ -52,10 +52,10 @@
                     <p class="eyebrow">SIM-FLYING · X-PLANE 12 / VATSIM</p>
                     <h1 class="hero__title" id="vatsim-title">模拟飞行<span class="hero__title-en">SIM-FLYING</span></h1>
                     <p class="hero__lede">把天空，<span>飞成日常。</span></p>
-                    <p class="hero__text">作为航空爱好者，有人选择去机场拍飞机，有人选择上 VATSIM 当空管；而我像其他很多人一样，选择亲自飞上去。主要飞 X-Plane 12，连飞平台用 VATSIM，一般周六会上线参加 Vatprc 的活动。我的呼号一般是 1023，看看能不能在航路上遇到我。</p>
+                    <p class="hero__text">我主要飞 X-Plane 12，连飞平台用 VATSIM，一般周六会上线参加 Vatprc 的活动，看看能不能在航路上遇到我。</p>
                     <div class="hero__actions">
                         <a class="btn btn--solid" href="#recent-flights">查看近期航班 <span>↓</span></a>
-                        <a class="btn btn--ghost" href="#replays">跳到视频回放 <span>→</span></a>
+                    <a class="btn btn--ghost" href="#replays">看最新飞行视频 <span>→</span></a>
                     </div>
                     <div class="hero-tags" aria-label="飞行关键词">
                         <span>X-PLANE 12</span>
@@ -146,46 +146,13 @@
             </div>
 
             <div class="flight-replays" id="replays" aria-labelledby="replays-title">
-                <div class="flight-replays__heading">
-                    <span class="flight-replays__eyebrow">FROM THE VIDEO ARCHIVE</span>
-                    <h2 id="replays-title">视频回放</h2>
-                    <p class="flight-replays__sub">不在这块牌上的飞行，也留了回放。</p>
-                </div>
-                <div class="flight-replays__list">
-                    <a class="replay-card" href="https://www.bilibili.com/video/BV1TYjW6dEnp/" target="_blank" rel="noopener noreferrer">
-                        <span class="replay-card__top">
-                            <span class="replay-card__date">2026.06.20</span>
-                            <span class="replay-card__tag">REPLAY</span>
-                        </span>
-                        <span class="replay-card__route">VHHH <span class="replay-card__arrow" aria-hidden="true">→</span> ZSPD</span>
-                        <span class="replay-card__meta">CCCA1023 · A359</span>
-                        <span class="replay-card__action">在 Bilibili 观看 <span aria-hidden="true">↗</span></span>
-                    </a>
-                    <a class="replay-card" href="https://www.bilibili.com/video/BV1zGDyBSEBd/?share_source=copy_web&amp;vd_source=c325555758cd240bc7bcc155303945d9" target="_blank" rel="noopener noreferrer">
-                        <span class="replay-card__top">
-                            <span class="replay-card__date">2026.04.12</span>
-                            <span class="replay-card__tag">REPLAY</span>
-                        </span>
-                        <span class="replay-card__route">ZUTF <span class="replay-card__arrow" aria-hidden="true">→</span> ZJSY</span>
-                        <span class="replay-card__meta">CHH1023 · A21N</span>
-                        <span class="replay-card__action">在 Bilibili 观看 <span aria-hidden="true">↗</span></span>
-                    </a>
-                    <a class="replay-card" href="https://www.bilibili.com/video/BV1ziSDBeEnA/?share_source=copy_web&amp;vd_source=c325555758cd240bc7bcc155303945d9" target="_blank" rel="noopener noreferrer">
-                        <span class="replay-card__top">
-                            <span class="replay-card__date">2026.04.05</span>
-                            <span class="replay-card__tag">REPLAY</span>
-                        </span>
-                        <span class="replay-card__route">ZSPD <span class="replay-card__arrow" aria-hidden="true">→</span> VHHH</span>
-                        <span class="replay-card__meta">CPA349 · A333</span>
-                        <span class="replay-card__action">在 Bilibili 观看 <span aria-hidden="true">↗</span></span>
-                    </a>
-                </div>
-                <div class="flight-replays__more" id="bilibiliMore" hidden>
+                <div class="flight-replays__more flight-replays__more--primary" id="bilibiliMore">
                     <div class="flight-replays__more-head">
-                        <span>LATEST FROM BILIBILI / 最新飞行视频</span>
+                        <h2 id="replays-title">LATEST FROM BILIBILI / 最新飞行视频</h2>
                         <a href="https://space.bilibili.com/530957345?spm_id_from=333.788.0.0" target="_blank" rel="noopener noreferrer">Bilibili 主页 <span aria-hidden="true">↗</span></a>
                     </div>
                     <div class="flight-replays__list flight-replays__list--synced" id="bilibiliSyncedList"></div>
+                    <p class="flight-replays__empty" id="bilibiliEmpty" hidden>暂时没有同步到最新飞行视频，<a href="https://space.bilibili.com/530957345?spm_id_from=333.788.0.0" target="_blank" rel="noopener noreferrer">去 Bilibili 主页看看 ↗</a></p>
                 </div>
             </div>
         </section>
