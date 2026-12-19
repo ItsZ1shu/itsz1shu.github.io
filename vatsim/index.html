@@ -1,85 +1,243 @@
 <!DOCTYPE html>
-<html>
+<html lang="zh-CN">
 <head>
-    <meta charset="UTF-8" />
-    <link rel="icon" href="https://itsz1shu.github.io/img/z1shu.ico" type="image/x-icon">
-    <title>在下紫薯_z1shu</title>
-    <link rel="stylesheet" type="text/css" href="https://itsz1shu.github.io/css/main.css">
-    
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#080d11">
+    <meta name="description" content="在下紫薯 z1shu 的模拟飞行主页：X-Plane 12、VATSIM 近期航班翻牌显示器与云端影像。">
+    <title>模拟飞行｜在下紫薯 z1shu</title>
+    <link rel="canonical" href="https://itsz1shu.github.io/vatsim/">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="在下紫薯 z1shu">
+    <meta property="og:title" content="模拟飞行｜在下紫薯 z1shu">
+    <meta property="og:description" content="把天空飞成日常：X-Plane 12、VATSIM 近期航班翻牌显示器与云端影像。">
+    <meta property="og:url" content="https://itsz1shu.github.io/vatsim/">
+    <meta property="og:image" content="https://itsz1shu.github.io/img/aviation/cloud-run-xp12-1280.webp">
+    <meta name="twitter:card" content="summary_large_image">
+    <link rel="icon" href="/img/z1shu.ico" type="image/x-icon">
+    <link rel="preload" href="/fonts/barlow-condensed-600.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="/fonts/barlow-condensed-700.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="/css/site.css">
+    <link rel="stylesheet" href="/css/flights-board.css">
+    <script src="/js/site.js" defer></script>
+    <script src="/js/flight-videos.js" defer></script>
+    <script src="/js/flights-board.js" defer></script>
 </head>
-<nav>
-    <link rel="stylesheet" type="text/css" href="https://itsz1shu.github.io/css/nav.css">
-    <div class="nav_div">
-        <a href="https://itsz1shu.github.io"><img src="https://itsz1shu.github.io/img/z1shu_logo_nav.png" ></a>
-        <a href="https://itsz1shu.github.io" class="link">首页</a>
-        <a href="https://itsz1shu.github.io/projects/" class="link">建筑</a>
-        <a href="https://itsz1shu.github.io/vatsim/" class="link">模拟飞行</a>
-    </div>
-</nav>
-<body>
-    <div class="banner_vat">
-        <!-- video src待制作 -->
-        <video class="vidbg" width="300" height="300" loop playsinline autoplay src="" tabindex="-1" muted="muted"></video>
-        <div class="slogan">
-            <div class="subtitle">Sim-Flying</div>
-            <div class="title">模拟飞行</div>
-        </div>
-    </div>
-    <div class="block">
-        <link rel="stylesheet" type="text/css" href="https://itsz1shu.github.io/css/block.css">
-        <div class="title">模拟飞行</div>
-        <div class="content">作为飞友，有人选择去机场拍飞机，有人选择上vatsim当空管，而我像其他很多人一样选择模拟飞行。我主要飞X-Plane12，连飞平台用Vatsim，一般周六会上线参加一些Vatprc的活动哦！我的呼号一般是1023，看看能不能找到我!</div>
-    </div>
-    <div class="block">
-        <link rel="stylesheet" type="text/css" href="https://itsz1shu.github.io/css/component.css">
-        <div class="title">近期航班</div>
-        <!--Copy From Here-->
-        <div class="component-container">
-            <span class="component-vatsim">
-                <div class="component-title-vatsim">VHHH✈ZSPD</div>
-                <hr>
-                <div style="text-align: left; margin-left: 10px;">
-                    <div class="component-text"><span class="component-text-bold">DATE: </span>2026.6.20</div>
-                    <div class="component-text"><span class="component-text-bold">CALLSIGN: </span>CCA1023</div>
-                    <div class="component-text"><span class="component-text-bold">AIRCRAFT TYPE: </span>A359</div>
-                    <div class="component-text"><span class="component-text-bold">ROUTE: </span>DCT LARIT V601 DOTMI/K0900S1065 A470 LJG B221 SHZ W58 BK BK91A</div>
-                </div>
-                    <div style="margin-top: 20px; text-align: right; margin-right: 30px;"><a class="component-link" href="https://www.bilibili.com/video/BV1TYjW6dEnp/">视频回放</a></div>
-            </span>
-            <span class="component-vatsim">
-                <div class="component-title-vatsim">ZUTF✈ZJSY</div>
-                <hr>
-                <div style="text-align: left; margin-left: 10px;">
-                    <div class="component-text"><span class="component-text-bold">DATE: </span>2026.4.12</div>
-                    <div class="component-text"><span class="component-text-bold">CALLSIGN: </span>CHH1023</div>
-                    <div class="component-text"><span class="component-text-bold">AIRCRAFT TYPE: </span>A21N</div>
-                    <div class="component-text"><span class="component-text-bold">ROUTE: </span>ATVAX W234 NIXID B330 KWE W181 XOLON APUPA UVUNO R339 BHY W70 NYB G221 WL</div>
-                </div>
-                    <div style="margin-top: 20px; text-align: right; margin-right: 30px;"><a class="component-link" href="https://www.bilibili.com/video/BV1zGDyBSEBd/?share_source=copy_web&vd_source=c325555758cd240bc7bcc155303945d9">视频回放</a></div>
-            </span>
-        </div>
-        <div class="component-container">
-            <span class="component-vatsim">
-                <div class="component-title-vatsim">ZSPD✈VHHH</div>
-                <hr>
-                <div style="text-align: left; margin-left: 10px;">
-                    <div class="component-text"><span class="component-text-bold">DATE: </span>2026.4.5</div>
-                    <div class="component-text"><span class="component-text-bold">CALLSIGN: </span>CPA349</div>
-                    <div class="component-text"><span class="component-text-bold">AIRCRAFT TYPE: </span>A333</div>
-                    <div class="component-text"><span class="component-text-bold">ROUTE: </span>PONAB W13 BEGMO W117 DST B221 LJG A470 DOTMI V512 ABBEY</div>
-                </div>
-                    <div style="margin-top: 20px; text-align: right; margin-right: 30px;"><a class="component-link" href="https://www.bilibili.com/video/BV1ziSDBeEnA/?share_source=copy_web&vd_source=c325555758cd240bc7bcc155303945d9">视频回放</a></div>
-            </span>
-        </div>
-    </div>
+<body class="page-vatsim">
+    <a class="skip-link" href="#main">跳到主要内容</a>
 
-<footer>
-    <div class="footer-logo"><a class="footer-img-link" href="https://itsz1shu.github.io"><img src="https://itsz1shu.github.io/img/z1shu_logo.png"></a></div>
-    <div class="footer-nav">
-        <a href="https://itsz1shu.github.io" class="link">首页</a>
-        <a href="https://itsz1shu.github.io/projects/" class="link">建筑</a>
-        <a href="https://itsz1shu.github.io/others/" class="link">其他</a>
-    </div>
-    <div class="copyright">Copyright 2025 ©  在下紫薯_z1shu</div>
-</footer>
+    <header class="site-header" data-site-header>
+        <div class="container site-header__inner">
+            <a class="brand" href="/" aria-label="在下紫薯 z1shu 首页">
+                <img src="/img/z1shu_logo_nav.png" alt="" width="1559" height="556">
+            </a>
+            <nav class="site-nav" aria-label="主导航">
+                <a href="/">首页</a>
+                <a href="/projects/">建筑</a>
+                <a href="/vatsim/" aria-current="page">模拟飞行</a>
+            </nav>
+        </div>
+    </header>
+
+    <main id="main">
+        <section class="hero hero--page hero--vatsim" aria-labelledby="vatsim-title">
+            <div class="hero__media">
+                <img src="/img/aviation/cloud-run-xp12-1280.webp"
+                     srcset="/img/aviation/cloud-run-xp12-1280.webp 1280w, /img/aviation/cloud-run-xp12-2560.webp 2560w"
+                     sizes="100vw" width="2560" height="1440" fetchpriority="high"
+                     alt="X-Plane 12 中，身披中国国际航空涂装的 777-300ER 正穿行在云层上方">
+            </div>
+            <div class="container hero__inner">
+                <div class="hero__content">
+                    <p class="eyebrow">SIM-FLYING · X-PLANE 12 / VATSIM</p>
+                    <h1 class="hero__title" id="vatsim-title">模拟飞行<span class="hero__title-en">SIM-FLYING</span></h1>
+                    <p class="hero__lede">把天空，<span>飞成日常。</span></p>
+                    <p class="hero__text">作为航空爱好者，有人选择去机场拍飞机，有人选择上 VATSIM 当空管；而我像其他很多人一样，选择亲自飞上去。主要飞 X-Plane 12，连飞平台用 VATSIM，一般周六会上线参加 Vatprc 的活动。我的呼号一般是 1023，看看能不能在航路上遇到我。</p>
+                    <div class="hero__actions">
+                        <a class="btn btn--solid" href="#recent-flights">查看近期航班 <span>↓</span></a>
+                        <a class="btn btn--ghost" href="#replays">跳到视频回放 <span>→</span></a>
+                    </div>
+                    <div class="hero-tags" aria-label="飞行关键词">
+                        <span>X-PLANE 12</span>
+                        <span>VATSIM</span>
+                        <span>SATURDAY · VATPRC</span>
+                        <span>CALLSIGN · 1023</span>
+                    </div>
+                </div>
+                <span class="hero__rail" aria-hidden="true">FLIGHT LOG / 2026</span>
+            </div>
+            <div class="hero__meta">
+                <div class="container hero__meta-inner">
+                    <span class="hero__meta-item"><b>01</b> X-PLANE 12</span>
+                    <span class="hero__meta-item"><b>02</b> VATSIM MEMBER 1958356</span>
+                    <span class="hero__meta-item"><b>03</b> CALLSIGN 1023</span>
+                    <span class="hero__meta-caption">X-PLANE 12 · 777-300ER</span>
+                </div>
+            </div>
+        </section>
+
+        <section class="section section--ink flights-section" id="recent-flights" aria-labelledby="flights-title">
+            <div class="flights-heading">
+                <span class="flights-heading__eyebrow">RECENT FLIGHTS · VATSIM</span>
+                <h2 class="title" id="flights-title">近期航班</h2>
+                <p class="flights-heading__sub">从 VATSIM 飞行记录同步，像机场翻牌一样，一班一班翻给你看。</p>
+            </div>
+
+            <div class="flights-stage">
+                <div class="flights-board" id="flightsBoard" data-state="loading">
+                    <span class="board__screw board__screw--tl" aria-hidden="true"></span>
+                    <span class="board__screw board__screw--tr" aria-hidden="true"></span>
+                    <span class="board__screw board__screw--bl" aria-hidden="true"></span>
+                    <span class="board__screw board__screw--br" aria-hidden="true"></span>
+
+                    <div class="board__top">
+                        <div class="board__identity">
+                            <span class="board__mark" aria-hidden="true">Z1</span>
+                            <span class="board__title">
+                                <span class="board__title-main">FLIGHT <em>LOG</em></span>
+                                <span class="board__title-sub">VATSIM · RECENT FLIGHTS</span>
+                            </span>
+                        </div>
+                        <div class="board__status">
+                            <span class="board__cid" id="boardCid">PILOT <b>······</b></span>
+                            <span class="board-link" id="boardStatus" data-state="loading">
+                                <i class="board-link__dot" aria-hidden="true"></i>
+                                <span id="boardStatusText">LINKING</span>
+                            </span>
+                            <button class="board__refresh" id="refreshFlights" type="button" aria-label="刷新航班数据" title="刷新航班数据" disabled>
+                                <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                                    <path d="M20 11a8.1 8.1 0 0 0-15.5-2M4 4v5h5M4 13a8.1 8.1 0 0 0 15.5 2M20 20v-5h-5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+                                </svg>
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="board__columns" aria-hidden="true">
+                        <span>日期 <small>DATE</small></span>
+                        <span>呼号 <small>CALLSIGN</small></span>
+                        <span>航线 <small>ROUTE</small></span>
+                        <span>机型 <small>TYPE</small></span>
+                        <span>开始 <small>START</small></span>
+                        <span>用时 <small>BLOCK</small></span>
+                    </div>
+
+                    <div class="board__rows" id="flightRows" aria-busy="true"></div>
+                    <p class="sr-only" id="boardMessage" role="status" aria-live="polite"></p>
+
+                    <div class="board__footer">
+                        <span class="board__source">SOURCE · <a href="https://vatsim.dev/api/core-api/members-api-history/" target="_blank" rel="noopener noreferrer">VATSIM CORE API</a></span>
+                        <span class="board__timezone">ALL TIMES · 北京时间 <b>UTC+8</b></span>
+                        <span class="board__updated" id="boardUpdated">AWAITING DATA</span>
+                    </div>
+                </div>
+
+                <p class="flights-hint" id="flightsHint" hidden>
+                    <span class="flights-hint__mark" aria-hidden="true">↳</span>
+                    点击任意航班，展开航路、相关视频与分享卡片
+                </p>
+                <noscript>
+                    <p class="flights-noscript">这块翻牌显示器需要启用 JavaScript 才能读取航班数据。</p>
+                </noscript>
+                <a class="flights-more-link" href="/vatsim/archive/">
+                    <span class="flights-more-link__kicker">FULL FLIGHT ARCHIVE</span>
+                    <span class="flights-more-link__title">更多记录 <span aria-hidden="true">→</span></span>
+                    <span class="flights-more-link__text">翻完这六班，再去看看之前飞过的全部航段。</span>
+                </a>
+            </div>
+
+            <div class="flight-replays" id="replays" aria-labelledby="replays-title">
+                <div class="flight-replays__heading">
+                    <span class="flight-replays__eyebrow">FROM THE VIDEO ARCHIVE</span>
+                    <h2 id="replays-title">视频回放</h2>
+                    <p class="flight-replays__sub">不在这块牌上的飞行，也留了回放。</p>
+                </div>
+                <div class="flight-replays__list">
+                    <a class="replay-card" href="https://www.bilibili.com/video/BV1TYjW6dEnp/" target="_blank" rel="noopener noreferrer">
+                        <span class="replay-card__top">
+                            <span class="replay-card__date">2026.06.20</span>
+                            <span class="replay-card__tag">REPLAY</span>
+                        </span>
+                        <span class="replay-card__route">VHHH <span class="replay-card__arrow" aria-hidden="true">→</span> ZSPD</span>
+                        <span class="replay-card__meta">CCCA1023 · A359</span>
+                        <span class="replay-card__action">在 Bilibili 观看 <span aria-hidden="true">↗</span></span>
+                    </a>
+                    <a class="replay-card" href="https://www.bilibili.com/video/BV1zGDyBSEBd/?share_source=copy_web&amp;vd_source=c325555758cd240bc7bcc155303945d9" target="_blank" rel="noopener noreferrer">
+                        <span class="replay-card__top">
+                            <span class="replay-card__date">2026.04.12</span>
+                            <span class="replay-card__tag">REPLAY</span>
+                        </span>
+                        <span class="replay-card__route">ZUTF <span class="replay-card__arrow" aria-hidden="true">→</span> ZJSY</span>
+                        <span class="replay-card__meta">CHH1023 · A21N</span>
+                        <span class="replay-card__action">在 Bilibili 观看 <span aria-hidden="true">↗</span></span>
+                    </a>
+                    <a class="replay-card" href="https://www.bilibili.com/video/BV1ziSDBeEnA/?share_source=copy_web&amp;vd_source=c325555758cd240bc7bcc155303945d9" target="_blank" rel="noopener noreferrer">
+                        <span class="replay-card__top">
+                            <span class="replay-card__date">2026.04.05</span>
+                            <span class="replay-card__tag">REPLAY</span>
+                        </span>
+                        <span class="replay-card__route">ZSPD <span class="replay-card__arrow" aria-hidden="true">→</span> VHHH</span>
+                        <span class="replay-card__meta">CPA349 · A333</span>
+                        <span class="replay-card__action">在 Bilibili 观看 <span aria-hidden="true">↗</span></span>
+                    </a>
+                </div>
+                <div class="flight-replays__more" id="bilibiliMore" hidden>
+                    <div class="flight-replays__more-head">
+                        <span>LATEST FROM BILIBILI / 最新飞行视频</span>
+                        <a href="https://space.bilibili.com/530957345?spm_id_from=333.788.0.0" target="_blank" rel="noopener noreferrer">Bilibili 主页 <span aria-hidden="true">↗</span></a>
+                    </div>
+                    <div class="flight-replays__list flight-replays__list--synced" id="bilibiliSyncedList"></div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <dialog class="share-dialog" id="shareDialog" aria-labelledby="shareTitle">
+        <div class="share-dialog__panel">
+            <button class="share-dialog__close" id="shareClose" type="button" aria-label="关闭分享卡片">×</button>
+            <div class="share-dialog__preview">
+                <canvas id="shareCanvas" width="1080" height="1350" role="img" aria-label="航班分享卡片"></canvas>
+            </div>
+            <div class="share-dialog__content">
+                <p class="share-dialog__eyebrow">SHARE THIS FLIGHT</p>
+                <h2 id="shareTitle">这班飞行，<br class="br-mobile">值得留一张记录。</h2>
+                <p class="share-dialog__text" id="shareSummary"></p>
+                <a class="share-dialog__video" id="shareVideoLink" target="_blank" rel="noopener noreferrer" hidden></a>
+                <div class="share-actions">
+                    <button class="share-action share-action--primary" id="downloadShare" type="button">保存分享图 <span aria-hidden="true">PNG</span></button>
+                    <button class="share-action" id="copyShareLink" type="button">复制分享链接 <span aria-hidden="true">LINK</span></button>
+                    <button class="share-action" id="nativeShare" type="button" hidden>系统分享 <span aria-hidden="true">SHARE</span></button>
+                    <button class="share-action share-action--text" id="copyShareText" type="button">复制纯文字版 <span aria-hidden="true">TEXT</span></button>
+                </div>
+                <p class="share-dialog__note">链接会直接打开这条航班记录；图片可以保存后发到聊天或动态里。分享图由页面实时绘制，不使用截图。</p>
+            </div>
+        </div>
+    </dialog>
+
+    <footer class="site-footer">
+        <div class="container site-footer__main">
+            <div class="site-footer__brand">
+                <img src="/img/z1shu_logo_nav.png" alt="在下紫薯 z1shu" width="1559" height="556">
+                <p class="site-footer__tagline">飞在天上，也建在方块里。<br>把喜欢的事情，慢慢做成自己的世界。</p>
+            </div>
+            <div class="site-footer__links">
+                <div class="site-footer__col">
+                    <span class="site-footer__label">EXPLORE</span>
+                    <a href="/">首页</a>
+                    <a href="/projects/">建筑</a>
+                    <a href="/vatsim/" aria-current="page">模拟飞行</a>
+                </div>
+                <div class="site-footer__col">
+                    <span class="site-footer__label">ELSEWHERE</span>
+                    <a href="https://space.bilibili.com/530957345" target="_blank" rel="noopener noreferrer">Bilibili ↗</a>
+                    <a href="https://qm.qq.com/q/lGPSeNE66A" target="_blank" rel="noopener noreferrer">QQ 群聊 ↗</a>
+                    <a href="https://pd.qq.com/s/j8tz1f39" target="_blank" rel="noopener noreferrer">QQ 频道 ↗</a>
+                </div>
+            </div>
+        </div>
+        <div class="container site-footer__bottom">
+            <span>© 2026 在下紫薯 z1shu</span>
+            <span>X-PLANE 12 · VATSIM · MINECRAFT</span>
+        </div>
+    </footer>
+</body>
 </html>
