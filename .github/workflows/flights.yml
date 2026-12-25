@@ -1,0 +1,84 @@
+name: Update flight data and deploy Pages
+
+on:
+  schedule:
+    # GitHub Actions cron uses UTC and may start a little after the hour.
+    - cron: "17 * * * *"
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+
+# The official Pages deployment flow: upload a fresh static artifact, then
+# deploy it. The workflow never pushes data commits with GITHUB_TOKEN and never
+# calls the legacy branch-build API (/pages/builds), so it does not depend on
+# GitHub Pages' branch-build auto-trigger behaviour.
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  update-and-deploy:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Check out the site
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Record current data checksums
+        if: github.event_name == 'schedule'
+        run: sha256sum vatsim/flights.json vatsim/archive.json vatsim/videos.json > "$RUNNER_TEMP/data-before.sha256"
+
+      # Run the same best-effort snapshot refresh on every event. A scheduled run
+      # with no data changes skips the Pages upload/deploy below; a push or a
+      # manual dispatch always deploys the whole site, including fresh data.
+      - name: Fetch recent flights from VATSIM
+        run: python scripts/update_vatsim.py
+
+      - name: Build the complete VATSIM flight archive
+        run: python scripts/update_vatsim_archive.py
+
+      - name: Sync recent flight videos from Bilibili
+        run: python scripts/update_bilibili.py
+
+      - name: Check whether scheduled data changed
+        id: changes
+        if: github.event_name == 'schedule'
+        run: |
+          if sha256sum -c "$RUNNER_TEMP/data-before.sha256" > /dev/null 2>&1; then
+            echo "data_changed=false" >> "$GITHUB_OUTPUT"
+          else
+            echo "data_changed=true" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Configure Pages
+        if: github.event_name != 'schedule' || steps.changes.outputs.data_changed == 'true'
+        uses: actions/configure-pages@v5
+
+      - name: Upload the generated site
+        if: github.event_name != 'schedule' || steps.changes.outputs.data_changed == 'true'
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: "."
+
+      - name: Deploy to GitHub Pages
+        id: deployment
+        if: github.event_name != 'schedule' || steps.changes.outputs.data_changed == 'true'
+        uses: actions/deploy-pages@v5
+
+      - name: Report unchanged scheduled data
+        if: github.event_name == 'schedule' && steps.changes.outputs.data_changed != 'true'
+        run: echo "Flight data and video list have not changed; GitHub Pages deployment skipped."
